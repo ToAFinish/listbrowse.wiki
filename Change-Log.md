@@ -1,11 +1,11 @@
 > COVERING VERSION 1.0 THROUGH CURRENT
 
-# 1.0 MAJOR RELEASE (to 4.5.9)
+# 1.0 MAJOR RELEASE
 5/19/2013
 
 * First release of a FREE Salesforce.com App
 
-# 1.1 (to 1.1.3)
+# 1.1 (1.1.3)
 5/26/2014 to 6/5/2017
 
 * Latest Version to fix ClickJacking Issue, with restriction to Read-Only
@@ -21,7 +21,7 @@
 
 * Lightning and Classic support, in Read/Write mode
 
-# 2.1 MAJOR RELEASE (to 2.1.2)
+# 2.1 MAJOR RELEASE (2.1.2)
 6/12/2017 to 6/29/2017
 
 * Sorting Update for Classic
@@ -41,7 +41,7 @@
 
 * Removed Javascript buttons, Security Tweaks, New Free Buttons, New License Structure
 
-# 2.7 (to 2.7.5)
+# 2.7 (2.7.5)
 2/4/2019 to 3/14/2019
 
 * New "Return to List" feature
@@ -66,15 +66,26 @@
 
 * New version of the Lightning Browse Button compatible with Console
 
-# 2.14 (to 2.14.1)
+# 2.14 (2.14.1)
 5/8/2019 to 4/7/2020
 
 * Simple App adding the functionality to browse any object's list views
 
-# 2.15 (to 2.15.2)
+# 2.15 (2.15.2)
 5/31/2019 to 4/7/2020
 
 * Fixed Back to List Function
 * Reversion of Console functionality
 * Classic browsing null fix
 
+# 2.16 MAJOR RELEASE (2.16.12)
+11/29/2019 to 5/12/2020
+
+* Implementation Guide Update
+* Browsing Statistics
+* Separation of Console vs Regular Browsing
+* Custom Object Browsing Speed Improvement
+* List Sorting for Lightning/Classic
+* Security Scan Fixes
+* Remote Site Setting Notice
+* Wording change: Browse Plan > Browse List
