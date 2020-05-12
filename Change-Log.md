@@ -37,8 +37,44 @@
 * Security Issues Resolved, Error with empty lists resolved
 
 # 2.6
-2/4/2019
+12/31/2018
+
+* Removed Javascript buttons, Security Tweaks, New Free Buttons, New License Structure
+
+# 2.7 (to 2.7.5)
+2/4/2019 to 3/14/2019
 
 * New "Return to List" feature
 * Fix for licensing on some orgs
+* Fix for Browsing Cases
+* Misc Fixes
+
+# 2.8
+3/15/2019
+
+* Licensing Updates for User-based installs
+
+# 2.9
+4/5/2019
+
+* Browse Cases and Tasks in Lightning
+* Browse Cases in Classic
+* Browse Tasks and Events in Classic via the Activity Browser Page
+
+# 2.10-2.13 DEPRECATED
+4/24/2019 to 
+
+* New version of the Lightning Browse Button compatible with Console
+
+# 2.14 (to 2.14.1)
+5/8/2019 to 4/7/2020
+
+* Simple App adding the functionality to browse any object's list views
+
+# 2.15 (to 2.15.2)
+5/31/2019 to 4/7/2020
+
+* Fixed Back to List Function
+* Reversion of Console functionality
+* Classic browsing null fix
 
