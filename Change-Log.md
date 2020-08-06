@@ -78,8 +78,8 @@
 * Reversion of Console functionality
 * Classic browsing null fix
 
-# 2.16 MAJOR RELEASE (2.16.12)
-11/29/2019 to 5/12/2020
+# 2.16 MAJOR RELEASE (2.16.13)
+11/29/2019 to 7/14/2020
 
 * Implementation Guide Update
 * Browsing Statistics
@@ -89,3 +89,5 @@
 * Security Scan Fixes
 * Remote Site Setting Notice
 * Wording change: Browse Plan > Browse List
+* Salesforce Security Review Updates
+
