@@ -78,7 +78,7 @@
 * Reversion of Console functionality
 * Classic browsing null fix
 
-# 2.16 MAJOR RELEASE (2.16.13)
+# 2.16 MAJOR RELEASE (2.16.13) PASSED SECURITY REVIEW WITH SALESFORCE
 11/29/2019 to 7/14/2020
 
 * Implementation Guide Update
@@ -91,3 +91,7 @@
 * Wording change: Browse Plan > Browse List
 * Salesforce Security Review Updates
 
+# 2.17 MAJOR RELEASE 
+9/9/2020
+
+* Expire feature parameters
