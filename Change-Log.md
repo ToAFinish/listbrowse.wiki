@@ -95,3 +95,11 @@
 9/9/2020
 
 * Expire feature parameters
+
+# 2.18 MAJOR RELEASE 
+2/4/2021
+
+* API versioning updates
+* Twitter page deprecation
+* Old Lightning Component deprecation
+* Install Script for Cleanup
