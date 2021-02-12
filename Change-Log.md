@@ -96,10 +96,16 @@
 
 * Expire feature parameters
 
-# 2.18 MAJOR RELEASE 
-2/4/2021
+# 2.18 MAJOR RELEASE (to 2.18.1)
+2/4/2021 to 2/11/2021
 
 * API versioning updates
 * Twitter page deprecation
 * Old Lightning Component deprecation
 * Install Script for Cleanup
+
+# 2.19 MAJOR RELEASE (to 2.19.2)
+2/11/2021 to 2/12/2021
+
+* New List Browse NonAdmin permission set for regular users of the app
+* Automated Security Scan improvements
