@@ -109,3 +109,8 @@
 
 * New List Browse NonAdmin permission set for regular users of the app
 * Automated Security Scan improvements
+
+# 2.20 MAJOR RELEASE 
+7/22/2021
+
+* Updated Implementation Guide (Classic items removed into separate document)
