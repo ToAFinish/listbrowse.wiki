@@ -110,7 +110,8 @@
 * New List Browse NonAdmin permission set for regular users of the app
 * Automated Security Scan improvements
 
-# 2.20 MAJOR RELEASE 
-7/22/2021
+# 2.20 MAJOR RELEASE (to 2.20.2)
+7/22/2021 to 11/30/2021
 
 * Updated Implementation Guide (Classic items removed into separate document)
+* Support for Browsing on the "Recent Records" list view after first clicking a tab
