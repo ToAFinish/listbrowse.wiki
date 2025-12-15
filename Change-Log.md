@@ -110,9 +110,21 @@
 * New List Browse NonAdmin permission set for regular users of the app
 * Automated Security Scan improvements
 
-# 2.20 MAJOR RELEASE (to 2.20.10)
-7/22/2021 to 9/16/2024
+# 2.20 MAJOR RELEASE (to 2.20.12)
+7/22/2021 to 10/3/2024
 
 * Updated Implementation Guide (Classic items removed into separate document)
 * Support for Browsing on the "Recent Records" list view after first clicking a tab
 * Misc bug fixes
+* Winter Salesforce release fixes based on pre-launch testing
+* Addressing Security scan issues
+* Updates to Salesforce API v60 for most components
+
+# 3.0 MAJOR RELEASE (to 3.0.3)
+11/21/2025 to 11/24/2025
+
+* Fresh Branding on all pages
+* Updates to Our Apps and Contact Us pages
+* Fixes for alerts on Configure pages
+* Removal of unused internal "Lightning" Javascript files
+* Addressing security scan issues
