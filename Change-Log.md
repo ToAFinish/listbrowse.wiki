@@ -120,11 +120,12 @@
 * Addressing Security scan issues
 * Updates to Salesforce API v60 for most components
 
-# 3.0 MAJOR RELEASE (to 3.0.3)
-11/21/2025 to 11/24/2025
+# 3.0 MAJOR RELEASE (to 3.0.4)
+11/21/2025 to 12/24/2025
 
 * Fresh Branding on all pages
 * Updates to Our Apps and Contact Us pages
 * Fixes for alerts on Configure pages
 * Removal of unused internal "Lightning" Javascript files
 * Addressing security scan issues
+* Converted app to Free Use (for now)
