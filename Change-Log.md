@@ -120,8 +120,8 @@
 * Addressing Security scan issues
 * Updates to Salesforce API v60 for most components
 
-# 3.0 MAJOR RELEASE (to 3.0.4)
-11/21/2025 to 12/24/2025
+# 3.0 MAJOR RELEASE (to 3.0.5)
+11/21/2025 to 1/6/2026
 
 * Fresh Branding on all pages
 * Updates to Our Apps and Contact Us pages
