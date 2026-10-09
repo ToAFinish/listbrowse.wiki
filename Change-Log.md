@@ -120,8 +120,8 @@
 * Addressing Security scan issues
 * Updates to Salesforce API v60 for most components
 
-# 3.0 MAJOR RELEASE (to 3.0.5)
-11/21/2025 to 1/6/2026
+# 3.0 MAJOR RELEASE (to 3.0.7)
+11/21/2025 to 10/9/2026
 
 * Fresh Branding on all pages
 * Updates to Our Apps and Contact Us pages
@@ -129,3 +129,7 @@
 * Removal of unused internal "Lightning" Javascript files
 * Addressing security scan issues
 * Converted app to Free Use (for now)
+* Pointed to online implementation guide
+* Pointed to online contact us/case page
+
+Change log moving to: https://www.toafinish.com/support/changes/list-browse/
